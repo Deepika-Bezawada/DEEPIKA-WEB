@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Book Store</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fff8f0;
+}
+
+/* Header */
+header {
+    background: purple;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Flexbox Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #5b2c6f;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 25px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+h2 {
+    color: purple;
+    text-align: center;
+}
+
+/* Grid Layout */
+.books {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.book {
+    background: #f2e6f5;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.book:hover {
+    background: #e1c8ed;
+    transform: scale(1.03);
+}
+
+button {
+    background: purple;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5b2c6f;
+}
+
+/* Media Query */
+@media (max-width: 600px) {
+    .books {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+}
+
+footer {
+    background: #5b2c6f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>BOOK HAVEN</h1>
+    <p>Your World of Books</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+    <a href="#offers">Offers</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="books">
+    <h2>Popular Books</h2>
+
+    <div class="books">
+
+        <div class="book">
+            <h3>Harry Potter</h3>
+            <p>Author: J.K. Rowling</p>
+            <p>Price: ₹450</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book">
+            <h3>Wings of Fire</h3>
+            <p>Author: A.P.J. Abdul Kalam</p>
+            <p>Price: ₹250</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book">
+            <h3>The Alchemist</h3>
+            <p>Author: Paulo Coelho</p>
+            <p>Price: ₹300</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Author: Robert Kiyosaki</p>
+            <p>Price: ₹350</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book">
+            <h3>Atomic Habits</h3>
+            <p>Author: James Clear</p>
+            <p>Price: ₹400</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book">
+            <h3>Think Like a Monk</h3>
+            <p>Author: Jay Shetty</p>
+            <p>Price: ₹320</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="offers">
+    <h2>Special Offers</h2>
+    <p>Get 20% discount on selected books.</p>
+    <p>Buy two books and get one bookmark free!</p>
+    <p>Free delivery on orders above ₹500.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to Book Haven, your favourite online book store.</p>
+    <p>We provide books from different categories like fiction,
+    science, technology and biographies.</p>
+    <p>Our aim is to make reading easy and affordable for everyone.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: bookhaven@gmail.com</p>
+    <p>Phone: 9876543210</p>
+    <p>Address: Vijayawada, Andhra Pradesh.</p>
+</section>
+
+<footer>
+    <p>© 2026 Book Haven Online Book Store</p>
+    <p>Happy Reading!</p>
+</footer>
+
+</body>
+</html>
