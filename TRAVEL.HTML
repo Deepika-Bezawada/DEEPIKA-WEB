@@ -1,0 +1,479 @@
+
+<html>
+<head>
+<title>World Travel and Tourism</title>
+
+<style>
+body {
+    background-image: url("https://png.pngtree.com/background/20210717/original/pngtree-golden-autumn-leaves-light-effect-background-picture-image_1442088.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    /* FLEXBOX */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+}
+
+th {
+    background-color: blue;
+    color: white;
+    text-align: center;
+}
+
+td {
+    text-align: center;
+    background-color: white;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+/* FLEXBOX */
+picture {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 90%;
+}
+
+picture img {
+    width: 45%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* CSS GRID */
+table {
+    width: 80%;
+    margin: 15px auto;
+    border-collapse: collapse;
+}
+
+/* HOVER EFFECT */
+a:hover {
+    color: red;
+    background-color: yellow;
+}
+
+tr:hover td {
+    background-color: lightyellow;
+}
+
+/* MEDIA QUERY */
+@media (max-width: 600px) {
+
+    picture {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    picture img {
+        width: 100%;
+        height: auto;
+    }
+
+    table {
+        width: 95%;
+        display: block;
+        overflow-x: auto;
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 style="color:Blue;text-align:center;">
+World Travel & Tourism Portal
+</h1>
+
+<h1>Explore the world with comfort and adventure</h1>
+
+<picture>
+<img src="https://img.magnific.com/free-photo/full-shot-travel-concept-with-landmarks_23-2149153258.jpg?semt=ais_test_b&w=740&q=80">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV_278ByEdRhKlrt7VzBk64pYywQgcv3E-ZWYu_YZI0UxEhgSggb9z7rM&s=10">
+</picture>
+
+<h1>
+Welcome to the World Travel & Tourism Portal.
+Plan your next vacation by exploring beautiful destinations,
+booking exciting tour packages, checking flight schedules
+and discovering famous foods around the world.
+</h1>
+
+<h1>Quick Navigation</h1>
+
+<table border="1">
+<tr>
+<th>Quick</th>
+<th>Destinations</th>
+<th>Flights</th>
+<th>Hotels</th>
+<th>Packages</th>
+<th>Contact</th>
+</tr>
+</table>
+
+<h1>Top Tourist Destinations</h1>
+
+<table border="1">
+<tr>
+<th>Country</th>
+<th>City</th>
+<th>Famous Place</th>
+<th>Best Season</th>
+<th>Rating</th>
+</tr>
+
+<tr>
+<td>India</td>
+<td>Agra</td>
+<td>Taj Mahal</td>
+<td>Winter</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+
+<tr>
+<td>France</td>
+<td>Paris</td>
+<td>Eiffel Tower</td>
+<td>Spring</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+
+<tr>
+<td>Japan</td>
+<td>Tokyo</td>
+<td>Mount Fuji</td>
+<td>Autumn</td>
+<td>⭐⭐⭐⭐</td>
+</tr>
+
+<tr>
+<td>Italy</td>
+<td>Rome</td>
+<td>Colosseum</td>
+<td>Summer</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+
+<tr>
+<td>Australia</td>
+<td>Sydney</td>
+<td>Opera House</td>
+<td>Spring</td>
+<td>⭐⭐⭐⭐</td>
+</tr>
+</table>
+
+<h1>Holiday Tour Packages</h1>
+
+<table border="1">
+<tr>
+<th colspan="6">Special Holiday Packages</th>
+</tr>
+<tr>
+<th>Packages</th>
+<th>Destination</th>
+<th>Days</th>
+<th>Hotel</th>
+<th>Price</th>
+<th>Availability</th>
+</tr>
+
+<tr>
+<td>Silver</td>
+<td>Dubai</td>
+<td>4</td>
+<td>3 Star</td>
+<td>45,000</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>Gold</td>
+<td>Paris</td>
+<td>6</td>
+<td>4 Star</td>
+<td>85,000</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>Platinum</td>
+<td>Switzerland</td>
+<td>8</td>
+<td>5 Star</td>
+<td>1,45,000</td>
+<td>Limited</td>
+</tr>
+</table>
+
+<h1>Famous Foods Around the World</h1>
+
+<table border="1">
+<tr>
+<th rowspan="2">Country</th>
+<th colspan="2">Popular Food</th>
+<th rowspan="2">Price</th>
+</tr>
+
+<tr>
+<th>Dish</th>
+<th>Category</th>
+</tr>
+
+<tr>
+<td>India</td>
+<td>Biryani</td>
+<td>Main Course</td>
+<td>350</td>
+</tr>
+
+<tr>
+<td>Italy</td>
+<td>Pizza</td>
+<td>Fast Food</td>
+<td>700</td>
+</tr>
+
+<tr>
+<td>Japan</td>
+<td>Sushi</td>
+<td>Sea Food</td>
+<td>1200</td>
+</tr>
+
+<tr>
+<td>Mexico</td>
+<td>Tacos</td>
+<td>Snack</td>
+<td>500</td>
+</tr>
+</table>
+
+<h1>International Festivals</h1>
+
+<table border="1">
+<tr>
+<th>Month</th>
+<th>Festival</th>
+<th>Country</th>
+<th>Visitors</th>
+</tr>
+
+<tr>
+<td rowspan="2">January</td>
+<td>Harbin Ice Festival</td>
+<td>China</td>
+<td>50,000</td>
+</tr>
+
+<tr>
+<td>Sydney Festival</td>
+<td>Australia</td>
+<td>25,000</td>
+</tr>
+
+<tr>
+<td rowspan="2">March</td>
+<td>Holi</td>
+<td>India</td>
+<td>1,00,000</td>
+</tr>
+
+<tr>
+<td>Cherry Blossom Festival</td>
+<td>Japan</td>
+<td>75,000</td>
+</tr>
+
+<tr>
+<td>October</td>
+<td>Oktoberfest</td>
+<td>Germany</td>
+<td>90,000</td>
+</tr>
+</table>
+
+<h1>Local Transportation</h1>
+
+<table border="1">
+<tr>
+<th>City</th>
+<th>Metro</th>
+<th>Bus</th>
+<th>Taxi</th>
+<th>Airport Distance</th>
+</tr>
+
+<tr>
+<td>Paris</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>30km</td>
+</tr>
+
+<tr>
+<td>Tokyo</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>18km</td>
+</tr>
+
+<tr>
+<td>Rome</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>22km</td>
+</tr>
+
+<tr>
+<td>Dubai</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>15km</td>
+</tr>
+</table>
+
+<h1>Travel Contact Information</h1>
+
+<table border="1">
+<tr>
+<th>Department</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Working Hours</th>
+</tr>
+
+<tr>
+<td>Customer Care</td>
+<td>care@travel.com</td>
+<td>9876543210</td>
+<td>24 Hours</td>
+</tr>
+
+<tr>
+<td>Flight Booking</td>
+<td>flights@travel.com</td>
+<td>9876500000</td>
+<td>8AM-10PM</td>
+</tr>
+
+<tr>
+<td>Hotel Booking</td>
+<td>hotels@travel.com</td>
+<td>9876511111</td>
+<td>24 Hours</td>
+</tr>
+
+<tr>
+<td>Tour Packages</td>
+<td>tours@travel.com</td>
+<td>9876522222</td>
+<td>9AM-8PM</td>
+</tr>
+</table>
+
+<h1>Useful Travel Websites</h1>
+
+<table border="1">
+<tr>
+<th>Website</th>
+<th>Purpose</th>
+</tr>
+
+<tr>
+<td><a href="https://www.google.com/">Google</a></td>
+<td>Search Destinations</td>
+</tr>
+
+<tr>
+<td><a href="https://www.wikipedia.org/">Wikipedia</a></td>
+<td>Learn About Countries</td>
+</tr>
+
+<tr>
+<td><a href="https://www.booking.com/">Booking.com</a></td>
+<td>Book Hotels</td>
+</tr>
+
+<tr>
+<td><a href="https://www.skyscanner.co.in/">Skyscanner</a></td>
+<td>Compare Flight Prices</td>
+</tr>
+</table>
+
+<h1>Travel Tips</h1>
+
+<h1>Carry your passport and travel documents safely.</h1>
+
+<h1>Arrive at the airport at least 3 hours before an international flight.</h1>
+
+<h1>Respect local traditions and cultures while travelling.</h1>
+
+<h1>Always keep emergency contact numbers with you during your trip.</h1>
+
+<h1>Quick Links</h1>
+
+<h2>Home</h2>
+<h2>Book Hotels</h2>
+<h2>Book Flights</h2>
+<h2>Google Maps</h2>
+<h2>Travel Videos</h2>
+
+<h1>About Our Portal</h1>
+
+<h1>
+The World Travel & Tourism Portal helps travelers explore
+destinations, compare travel packages, find luxury hotels,
+discover famous foods and access useful travel resources
+from one place.
+</h1>
+
+<table border="1">
+<tr>
+<th>World Travel</th>
+<th>Tourism Portal</th>
+</tr>
+
+<tr>
+<td>Email</td>
+<td>info@travelportal.com</td>
+</tr>
+
+<tr>
+<td>Phone</td>
+<td>+919876543210</td>
+</tr>
+
+<tr>
+<td>Website</td>
+<td>www.travelportal.com</td>
+</tr>
+</table>
+
+</body>
+</html>
